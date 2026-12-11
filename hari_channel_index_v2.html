@@ -479,13 +479,15 @@ const SHORT_RAW=[
 });
 
 const ALL=[...LONG,...SHORT_RAW];
+const VARIANTS={'俞':'兪','腧':'兪','頰':'頬','關':'関','衝':'衝','髎':'髎','谿':'渓','溪':'渓','絡':'絡','經':'経','氣':'気','鬱':'欝','門':'門','衞':'衛','營':'営','藏':'臓','髮':'髪','顏':'顔','證':'証','醫':'医','鍼':'鍼','針':'鍼','藥':'薬','體':'体','濕':'湿','淸':'清','靈':'霊','樞':'枢','難':'難','脈':'脈','脉':'脈','鬲':'膈','歸':'帰','陰':'陰','陽':'陽','髄':'髄','傳':'伝','實':'実','虛':'虚','虚':'虚','黃':'黄','區':'区','臟':'臓'};
+function normQ(s){s=(s||'').normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));return s.replace(/[\s\S]/g,c=>VARIANTS[c]||c);}
 let currentType='すべて',currentCat='すべて',currentQ='';
 
 function render(){
   let list=ALL;
   if(currentType!=='すべて') list=list.filter(v=>v.type===currentType);
   if(currentCat!=='すべて')  list=list.filter(v=>v.cat===currentCat);
-  if(currentQ){const q=currentQ.toLowerCase();list=list.filter(v=>v.title.toLowerCase().includes(q));}
+  if(currentQ){const q=normQ(currentQ).trim();if(q)list=list.filter(v=>normQ(v.title).includes(q));}
   document.getElementById('countBar').innerHTML=`全 <span>${ALL.length}</span> 本 ／ 表示中 <span>${list.length}</span> 本`;
   if(!list.length){document.getElementById('content').innerHTML='<div class="empty">該当する動画が見つかりませんでした。</div>';return;}
   const groups={};
