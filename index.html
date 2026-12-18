@@ -255,6 +255,13 @@
     letter-spacing: 0.05em;
     margin-bottom: 4px;
   }
+  .card-yt-badge {
+    font-size: 10px;
+    color: #ff0000;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    margin-bottom: 4px;
+  }
 
   /* ── EMPTY ── */
   .no-result {
@@ -430,6 +437,7 @@ const CATS = [
     ["足底腱膜炎","朝の一歩目の激痛を放置しないで","https://www.instagram.com/reel/Ddn61n8CjBW/"],
     ["変形性膝関節症","軟骨が戻らなくても鍼で痛みが軽くなる理由","https://www.instagram.com/reel/DfOKfWFiO_m/"],
     ["気象病","雨の日の頭痛・めまいを東洋医学×最新科学で読み解く","https://www.instagram.com/reel/Dgg-Y7EiIPM/"],
+    ["手根管症候群","夜中や朝方の手のしびれ・しびれやすい指の特徴","https://www.instagram.com/reel/DgzO34wCp_E/"],
   ]},
   { name: "経穴（ツボ）", icon: "📍", items: [
     ["頭維穴","頭の境を守る門！思考のリセットボタン","https://www.instagram.com/reel/DWND02vAj89/"],
@@ -523,6 +531,8 @@ const CATS = [
     ["通里穴","手首のツボが「心と言葉」につながる理由","https://www.instagram.com/reel/DfqxzQNCsfg/"],
     ["巨闕穴","「心のツボ」と古典の知恵・自律神経のつながり","https://www.instagram.com/reel/DgZf4j-iO6T/"],
     ["心兪穴","2000年前の知恵と自律神経が交わる背中のツボ","https://www.instagram.com/reel/DgtgvHPi44C/"],
+    ["湧泉穴","ゆうせん・足裏唯一のツボ｜のぼせ・冷え・自律神経","https://www.instagram.com/reel/Dg65F2ACJ_6/"],
+    ["陽陵泉穴","ようりょうせん・全身の筋肉や腱のトラブルを整えるツボ","https://www.instagram.com/reel/DhAGvXTiGB5/"],
   ]},
   { name: "東洋医学・鍼灸理論", icon: "📜", items: [
     ["ペインマトリックス","不安・緊張・ストレスと神経の遷延化","https://www.instagram.com/reel/DV7p26Qgr5O/"],
@@ -586,6 +596,10 @@ const CATS = [
     ["難経六十六難","「原穴」とは？根本治療の考え方","https://www.instagram.com/reel/DbKnGyHCF10/"],
     ["難経二十三難","十六丈二尺の経脈・中焦から始まる気血の巡り","https://www.instagram.com/reel/DdIX-rWih3H/"],
     ["病気はある日突然始まるのか？","『難経』に学ぶ「気と血」と不調のサイン","https://www.instagram.com/reel/DdVofs1qRvM/"],
+    ["なぜ五臓六腑に「脳」はないのか？","2000年前の医学と現代の脳科学","https://youtu.be/2M79jCDT8Jw"],
+    ["経絡の正体","ツボは知ってるけど、それをつなぐ経絡の正体はよくわからない","https://youtu.be/AkmM7zXEcAk"],
+    ["脈診の設計図「一寸九分」","『難経』はなぜ手首の脈を陰と陽に分けたのか？","https://www.instagram.com/reel/Dg9sNN0i_J5/"],
+    ["鍼灸大全 第1回","同じ腰痛なのになぜ治療が変わるのか？","https://youtu.be/eWQrW6aAVOc"],
   ]},
   { name: "健康・養生・予防", icon: "🌿", items: [
     ["長生きしてもらいたいと","","https://www.instagram.com/reel/DD5-2M9CcjB/"],
@@ -678,7 +692,7 @@ function render() {
       <div class="grid">
         ${s.items.map(([title, desc, url]) => `
           <div class="card${url ? ' card-link' : ''}" ${url ? `onclick="window.open('${url}','_blank')"` : ''}>
-            ${url ? '<div class="card-ig-badge">▶ Instagram</div>' : ''}
+            ${!url ? '' : /youtu\.?be/.test(url) ? '<div class="card-yt-badge">▶ YouTube</div>' : '<div class="card-ig-badge">▶ Instagram</div>'}
             <div class="card-title">${highlight(title, query)}</div>
             ${desc ? `<div class="card-desc">${highlight(desc, query)}</div>` : ''}
           </div>
