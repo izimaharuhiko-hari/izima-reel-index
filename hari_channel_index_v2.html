@@ -192,7 +192,8 @@ const LONG=[
   {title:'【完全解説】東洋医学の身体の地図「経絡」のすべて｜ツボ・十二経脈・要穴から現代医学の検証まで30分で総まとめ',cat:'東洋医学・理論',url:'https://www.youtube.com/watch?v=AkmM7zXEcAk'},
   {title:'なぜ東洋医学の五臓六腑に「脳」はないのか？｜2000年前の医学と現代の脳科学‼️',cat:'東洋医学・理論',url:'https://www.youtube.com/watch?v=2M79jCDT8Jw'},
   {title:'鍼灸医学の定義と治療の対象【鍼灸大全1-1】',cat:'東洋医学・理論',url:'https://www.youtube.com/watch?v=eWQrW6aAVOc'},
-  {title:'マウスの一生に鍼を打ち続けた鍼灸師｜黒野保三先生の肉声と研究記録【研究開始40周年】',cat:'東洋医学・理論',url:'https://www.youtube.com/watch?v=RXH2g7CBXRM'}
+  {title:'マウスの一生に鍼を打ち続けた鍼灸師｜黒野保三先生の肉声と研究記録【研究開始40周年】',cat:'東洋医学・理論',url:'https://www.youtube.com/watch?v=RXH2g7CBXRM'},
+  {title:'鍼灸診療の真髄――「形」を守るか「神」を守るか【鍼灸大全 1-2】',cat:'東洋医学・理論',url:'https://www.youtube.com/watch?v=42MXtWbAkd0'}
 ].map(v=>({...v,type:'ロング'}));
 
 const SHORT_RAW=[
@@ -473,7 +474,7 @@ const SHORT_RAW=[
   ['なぜ緊張すると手に汗をかくの？｜いじまるくんの健康雑学 Vol.1','https://www.youtube.com/shorts/GL5O2I_IbHI'],
   ['なぜ緊張すると心臓がドキドキするの⁉️｜いじまるくんの健康雑学 Vol.2','https://www.youtube.com/shorts/vK0nAHmisBo'],
   ['なぜ緊張するとお腹が痛くなるの？｜いじまるくんの健康雑学 Vol.3','https://www.youtube.com/shorts/7DmEhl9Ww5k'],
-  ['【腎経図鑑】KI1 湧泉（ゆうせん）｜全身唯一の足底経穴','https://www.youtube.com/shorts/wbY1TabF5ig'],
+  ['湧泉（ゆうせん）｜全身唯一の足底経穴','https://www.youtube.com/shorts/wbY1TabF5ig'],
   ['なぜ寒いと体がブルブル震えるの？｜いじまるくんの健康雑学 Vol.4','https://www.youtube.com/shorts/p_EpRUyol1M'],
   ['手首の「たった6cm」が全身を映す理由｜古典『難経』第二難が解き明かす脈診と陰陽の設計図','https://www.youtube.com/shorts/smptHceuJHQ'],
   ['なぜお風呂に入ると指がシワシワになるの？｜いじまるくんの健康雑学 Vol.5','https://www.youtube.com/shorts/lgud2AxEmjo'],
@@ -491,12 +492,16 @@ const SHORT_RAW=[
   ['膈兪（かくゆ）｜八会穴「血会」・四花穴の位置と解剖','https://www.youtube.com/shorts/ueKzeGMHG7M'],
   ['なぜ辛いものを食べると汗が出るの？｜いじまるくんの健康雑学 Vol.13','https://www.youtube.com/shorts/l5Pvx11iqdY'],
   ['豊隆（ほうりゅう）｜すねのツボが、なぜ頭や喉に届くのか｜余分な水分と滞りをさばく','https://www.youtube.com/shorts/l-X_SRab2Lc'],
-  ['なぜ冬になると唇がカサカサになるの？｜いじまるくんの健康雑学 Vol.14','https://www.youtube.com/shorts/v970kWYr8eQ']
+  ['なぜ冬になると唇がカサカサになるの？｜いじまるくんの健康雑学 Vol.14','https://www.youtube.com/shorts/v970kWYr8eQ'],
+  ['男女で脈の強さが逆？『難経』第十九難が説く「男女の常脈」','https://www.youtube.com/shorts/zhiUfFWCwT4'],
+  ['なぜ冬になると静電気でバチッとなるの？｜いじまるくんの健康雑学 Vol.15','https://www.youtube.com/shorts/uS6nJIzkszQ'],
+  ['お盆も、お正月も。なぜマウスに鍼を打ち続けたのか｜黒野保三先生の肉声','https://www.youtube.com/shorts/dzi_ce1fxPc'],
+  ['なぜ冬になると手がかじかむの？｜いじまるくんの健康雑学 Vol.16','https://www.youtube.com/shorts/NKWNQ1qk8K4']
 ].map(([title,url])=>{
   const t=title;
   let cat='症状・疾患';
   if(/穴|けつ|ほうりゅう|心兪|しんゆ|ごうこく|たいけい|かんげん|れっけつ|しょうかい|しんもん|てさんり|かくそん|ようはく|ちそう|うんもん|しょうざん|いんりょうせん|ないかん|てんとつ|げかん|しいん|ずいけつ|だんちゅう|かんこつ|ぎょさい|ひゃくえ|けんせい|きかい|きもん|てんすう|じんゆ|ちゅうかん|こうこう|だいじょ|ふうち|てんちゅう|はいゆ|けついんゆ|ふくと|たいえん|れんせん|ちゅうふ|めいもん|ろうきゅう|げいこう|しゃくたく|たいしょう|さんようらく|じもん|しょうしょう|だいりょう|少商|大陵|だいつい|けっかい|こんろん|百会|合谷|足三里|三陰交|太衝|内関|天突|曲池|翳風|膻中|完骨|魚際|肺兪|肩井|気海|期門|天枢|腎兪|中脘|膏肓|大杼|風池|天柱|厥陰兪|鳩尾/.test(t)) cat='ツボ・経穴';
-  else if(/難経|経絡|東洋医学|気血|陰陽|養生訓|医心方|黄帝内経|生体制御|穴名考|江戸|杉山和一|鍼灸医学の歴史|361経穴|黒野式|日本最古|中国最古|黄帝八十一難経|脈診|本神篇|九鍼十二原|上古天真論|陰陽応象大論|生気通天論|四気調神大論|邪客篇|経脈篇|官鍼篇|霊枢|素問/.test(t)) cat='東洋医学・理論';
+  else if(/難経|マウスに鍼|経絡|東洋医学|気血|陰陽|養生訓|医心方|黄帝内経|生体制御|穴名考|江戸|杉山和一|鍼灸医学の歴史|361経穴|黒野式|日本最古|中国最古|黄帝八十一難経|脈診|本神篇|九鍼十二原|上古天真論|陰陽応象大論|生気通天論|四気調神大論|邪客篇|経脈篇|官鍼篇|霊枢|素問/.test(t)) cat='東洋医学・理論';
   else if(/逆子.*セルフ|養生|セルフケア/.test(t)) cat='セルフケア・養生';
   else if(/症例|改善.*過程|治療方法.*紹介|施術方法|訓練方法|生体制御療法|技術訓練|無痛|刺さない|人間性|研究.*紹介|鍼で炎症|足三里.*研究|解剖学的|必読書|柳原法|発症後.*注意|鍼灸.*真髄|世界で話題|今世界|治し方|鍼治療.*できること|鍼灸院で治療する|ファシア|保険適用|世界.*研究|AIと/.test(t)) cat='施術・治療紹介';
   else if(/アクセス|受付時間|治療費|初めての方|相談|ほっとする空間|よく頂くご質問/.test(t)) cat='院内案内';
